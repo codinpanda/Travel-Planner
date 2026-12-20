@@ -1,24 +1,28 @@
-# Premium Travel Planner Assistant 🌍
+# Travel Planner
 
-A production-grade, interactive travel recommendation dashboard built with Streamlit and Plotly. This app filters through curated datasets to match you with top destinations based on multiple dynamic criteria (budget, type, and minimum rating).
+A Streamlit app that recommends travel destinations from a 500-row dataset, filtered by budget, trip length, trip type, transport and minimum rating, with an interactive Plotly chart of the matches.
 
-## Core Features
-*   **Dynamic Data Filtering**: Applies logical constraints against maximum budget, travel style, and quality rating.
-*   **Clean UI Architecture**: Scalable left-sidebar property configurations.
-*   **Interactive Visualizations**: High-fidelity scatter/bubble plots via Plotly allowing for zoom, pan, hover tooltips, and image exports.
-*   **Production Code Standards**: Type hinted, modular Python functions ensuring maintainable architecture.
+## Features
 
-## Installation & Setup
+- Sidebar filters: maximum budget, number of days, experience type (adventure or chill), transport options and minimum rating. All filters must match (AND logic).
+- Sort the matching destinations by your chosen field.
+- Interactive Plotly chart with zoom, hover details and image export.
 
-1. **Clone the repository** (if fetched from remote)
-2. **Install core requirements**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. **Boot the Streamlit App**:
-   ```bash
-   streamlit run streamlit_app.py
-   ```
+## Data
 
-## Included Data
-Operates strictly off `travel_500.csv` containing metrics around destination viability, duration, location, format, and cost algorithms.
+`travel_500.csv` contains 500 destinations in India with columns `destination`, `cost` (about 5,000 to 25,000), `rating` (3.5 to 5.0), `type`, `location`, `days`, `best_time` and `transport`. It is a sample dataset for the project, not scraped or live travel data.
+
+## Run it
+
+```bash
+git clone https://github.com/codinpanda/Travel-Planner.git
+cd Travel-Planner
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+`travel_planner.ipynb` holds the exploration done before the app was built.
+
+## Tools
+
+Python, Streamlit, pandas, Plotly, Matplotlib.
